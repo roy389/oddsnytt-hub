@@ -1,215 +1,7 @@
 {
-  "generatedAt": "2026-12-08T18:19:38.761Z",
+  "generatedAt": "2026-12-09T20:53:09.974Z",
   "source": "The Odds API (https://the-odds-api.com)",
   "matches": [
-    {
-      "id": "9aeb221243f84003c1857479e76c7c09",
-      "league": "UEFA Champions League",
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "odds": {
-        "home": 2.62,
-        "draw": 3.6,
-        "away": 2.92
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "c9c3058395e023c35505d79c505f7c23",
-      "league": "UEFA Champions League",
-      "home": "AS Roma",
-      "away": "Sporting Lisbon",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "odds": {
-        "home": 1.57,
-        "draw": 4.9,
-        "away": 6
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "c37eddcccf96c6e365db48d92361243e",
-      "league": "UEFA Champions League",
-      "home": "Aston Villa",
-      "away": "Paris Saint Germain",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "odds": {
-        "home": 3.9,
-        "draw": 4.1,
-        "away": 2.01
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "2f13c5da1a2d2a94e4ceb59feca66992",
-      "league": "UEFA Champions League",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "odds": {
-        "home": 2.09,
-        "draw": 4.4,
-        "away": 3.5
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "87632464088d5ba058a6778feb2dc1a7",
-      "league": "UEFA Champions League",
-      "home": "Bayern Munich",
-      "away": "Slavia Praha",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "odds": {
-        "home": 1.21,
-        "draw": 9.2,
-        "away": 17.5
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "be2b45def43d95fa2344420b4290e22c",
-      "league": "UEFA Champions League",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "odds": {
-        "home": 1.96,
-        "draw": 4.4,
-        "away": 3.8
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "afc6d69dfe736e86d3cab235f91c2c27",
-      "league": "UEFA Champions League",
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "odds": {
-        "home": 2.1,
-        "draw": 4.4,
-        "away": 3.35
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "8742d72bd33f03a724809542a766f7d4",
-      "league": "UEFA Champions League",
-      "home": "Real Betis",
-      "away": "Como",
-      "kickoff": "2026-12-09T17:45:00Z",
-      "odds": {
-        "home": 2.75,
-        "draw": 4,
-        "away": 2.68
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "02ef18ded1d7ed2c53c83802f1b260a4",
-      "league": "UEFA Champions League",
-      "home": "ŠK Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "kickoff": "2026-12-09T17:45:00Z",
-      "odds": {
-        "home": 5.6,
-        "draw": 4.37,
-        "away": 1.7
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "90941f0ac4b961cf3e119d5dce65ccfa",
-      "league": "UEFA Champions League",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "odds": {
-        "home": 2.25,
-        "draw": 4.15,
-        "away": 3.2
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "30e99708798a975dc6d3c7ae8f72062f",
-      "league": "UEFA Champions League",
-      "home": "PSV Eindhoven",
-      "away": "Atlético Madrid",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "odds": {
-        "home": 3.65,
-        "draw": 4.3,
-        "away": 2.02
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
-      "league": "UEFA Champions League",
-      "home": "RC Lens",
-      "away": "Bodø/Glimt",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "odds": {
-        "home": 2.48,
-        "draw": 4.05,
-        "away": 2.88
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "035ff956c73ea2a9700fef5aaa880268",
-      "league": "UEFA Champions League",
-      "home": "Borussia Dortmund",
-      "away": "Inter Milan",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "odds": {
-        "home": 2.64,
-        "draw": 4,
-        "away": 2.68
-      },
-      "bookmakerCount": 22
-    },
-    {
-      "id": "1acb765b628f5ee04071df556d5fe842",
-      "league": "UEFA Champions League",
-      "home": "LASK",
-      "away": "Fenerbahce",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "odds": {
-        "home": 2.98,
-        "draw": 4,
-        "away": 2.44
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "2de9daab886f1298c62e23c7439b5a81",
-      "league": "UEFA Champions League",
-      "home": "VfB Stuttgart",
-      "away": "Lille",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "odds": {
-        "home": 2.02,
-        "draw": 4.2,
-        "away": 3.98
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "d4ac366d8f949adc772695474ea5487e",
-      "league": "UEFA Champions League",
-      "home": "Liverpool",
-      "away": "Porto",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "odds": {
-        "home": 1.54,
-        "draw": 5,
-        "away": 6.8
-      },
-      "bookmakerCount": 23
-    },
     {
       "id": "29b7977e60b22e9a6f53559a55d5c4e9",
       "league": "UEFA Europa League",
@@ -217,9 +9,9 @@
       "away": "SK Sturm Graz",
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
-        "home": 1.44,
+        "home": 1.43,
         "draw": 5.6,
-        "away": 8
+        "away": 8.2
       },
       "bookmakerCount": 20
     },
@@ -230,9 +22,9 @@
       "away": "TSG Hoffenheim",
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
-        "home": 2.68,
-        "draw": 4,
-        "away": 2.63
+        "home": 2.7,
+        "draw": 3.95,
+        "away": 2.64
       },
       "bookmakerCount": 20
     },
@@ -243,9 +35,9 @@
       "away": "Celta Vigo",
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
-        "home": 2.4,
+        "home": 2.52,
         "draw": 3.65,
-        "away": 3.15
+        "away": 3.1
       },
       "bookmakerCount": 20
     },
@@ -257,7 +49,7 @@
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
         "home": 3.25,
-        "draw": 4,
+        "draw": 3.95,
         "away": 2.23
       },
       "bookmakerCount": 20
@@ -269,9 +61,9 @@
       "away": "Crystal Palace",
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
-        "home": 5.1,
+        "home": 4.9,
         "draw": 4.5,
-        "away": 1.72
+        "away": 1.78
       },
       "bookmakerCount": 20
     },
@@ -283,8 +75,8 @@
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
         "home": 1.82,
-        "draw": 4.2,
-        "away": 4.5
+        "draw": 4.12,
+        "away": 4.6
       },
       "bookmakerCount": 20
     },
@@ -295,8 +87,8 @@
       "away": "NEC Nijmegen",
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
-        "home": 7.5,
-        "draw": 6,
+        "home": 7.1,
+        "draw": 5.8,
         "away": 1.45
       },
       "bookmakerCount": 20
@@ -309,8 +101,8 @@
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
         "home": 11,
-        "draw": 6.6,
-        "away": 1.32
+        "draw": 7,
+        "away": 1.3
       },
       "bookmakerCount": 20
     },
@@ -321,7 +113,7 @@
       "away": "Olympiakos Piraeus",
       "kickoff": "2026-12-10T17:45:00Z",
       "odds": {
-        "home": 6.6,
+        "home": 6.8,
         "draw": 4.6,
         "away": 1.57
       },
@@ -334,9 +126,9 @@
       "away": "Sunderland",
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
-        "home": 1.85,
+        "home": 1.82,
         "draw": 4,
-        "away": 4.9
+        "away": 4.8
       },
       "bookmakerCount": 20
     },
@@ -347,9 +139,9 @@
       "away": "Besiktas JK",
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
-        "home": 1.58,
-        "draw": 5,
-        "away": 5.7
+        "home": 1.54,
+        "draw": 5.3,
+        "away": 6.6
       },
       "bookmakerCount": 20
     },
@@ -361,8 +153,8 @@
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
         "home": 1.15,
-        "draw": 11,
-        "away": 23
+        "draw": 11.5,
+        "away": 21
       },
       "bookmakerCount": 20
     },
@@ -373,9 +165,9 @@
       "away": "Viktoria Plzeň",
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
-        "home": 1.23,
-        "draw": 8,
-        "away": 15
+        "home": 1.29,
+        "draw": 7,
+        "away": 13
       },
       "bookmakerCount": 20
     },
@@ -386,7 +178,7 @@
       "away": "Ferencváros TC",
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
-        "home": 2.9,
+        "home": 2.94,
         "draw": 3.65,
         "away": 2.63
       },
@@ -412,9 +204,9 @@
       "away": "Union Saint-Gilloise",
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
-        "home": 2.38,
-        "draw": 3.8,
-        "away": 3.3
+        "home": 2.5,
+        "draw": 3.7,
+        "away": 3.17
       },
       "bookmakerCount": 20
     },
@@ -425,9 +217,9 @@
       "away": "Torreense",
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
-        "home": 1.2,
-        "draw": 9.2,
-        "away": 20
+        "home": 1.17,
+        "draw": 10.5,
+        "away": 22
       },
       "bookmakerCount": 20
     },
@@ -438,9 +230,9 @@
       "away": "Sparta Prague",
       "kickoff": "2026-12-10T20:00:00Z",
       "odds": {
-        "home": 2.05,
+        "home": 2.06,
         "draw": 4.2,
-        "away": 3.6
+        "away": 3.65
       },
       "bookmakerCount": 20
     },
@@ -451,7 +243,7 @@
       "away": "FC Schalke 04",
       "kickoff": "2026-12-11T19:30:00Z",
       "odds": {
-        "home": 2.4,
+        "home": 2.38,
         "draw": 3.72,
         "away": 3.19
       },
@@ -464,8 +256,8 @@
       "away": "Frosinone",
       "kickoff": "2026-12-11T19:45:00Z",
       "odds": {
-        "home": 3.3,
-        "draw": 4,
+        "home": 3.35,
+        "draw": 3.96,
         "away": 2.24
       },
       "bookmakerCount": 25
@@ -477,7 +269,7 @@
       "away": "Toulouse",
       "kickoff": "2026-12-11T19:45:00Z",
       "odds": {
-        "home": 4.36,
+        "home": 4.4,
         "draw": 3.9,
         "away": 1.93
       },
@@ -490,9 +282,9 @@
       "away": "Sevilla",
       "kickoff": "2026-12-11T20:00:00Z",
       "odds": {
-        "home": 3.95,
-        "draw": 3.6,
-        "away": 2.24
+        "home": 4.1,
+        "draw": 3.7,
+        "away": 2.08
       },
       "bookmakerCount": 21
     },
@@ -516,9 +308,9 @@
       "away": "Venezia",
       "kickoff": "2026-12-12T14:00:00Z",
       "odds": {
-        "home": 2.74,
+        "home": 2.86,
         "draw": 3.5,
-        "away": 2.96
+        "away": 2.88
       },
       "bookmakerCount": 25
     },
@@ -529,9 +321,9 @@
       "away": "RB Leipzig",
       "kickoff": "2026-12-12T14:30:00Z",
       "odds": {
-        "home": 4.1,
-        "draw": 4.41,
-        "away": 1.94
+        "home": 4.2,
+        "draw": 4.35,
+        "away": 1.95
       },
       "bookmakerCount": 23
     },
@@ -542,8 +334,8 @@
       "away": "Augsburg",
       "kickoff": "2026-12-12T14:30:00Z",
       "odds": {
-        "home": 1.55,
-        "draw": 5.3,
+        "home": 1.56,
+        "draw": 5.2,
         "away": 6.5
       },
       "bookmakerCount": 23
@@ -555,7 +347,7 @@
       "away": "Elversberg",
       "kickoff": "2026-12-12T14:30:00Z",
       "odds": {
-        "home": 2.38,
+        "home": 2.4,
         "draw": 4,
         "away": 3.06
       },
@@ -568,8 +360,8 @@
       "away": "Union Berlin",
       "kickoff": "2026-12-12T14:30:00Z",
       "odds": {
-        "home": 1.41,
-        "draw": 5.85,
+        "home": 1.42,
+        "draw": 5.9,
         "away": 8.5
       },
       "bookmakerCount": 23
@@ -582,8 +374,8 @@
       "kickoff": "2026-12-12T15:00:00Z",
       "odds": {
         "home": 3.25,
-        "draw": 3.7,
-        "away": 2.45
+        "draw": 3.65,
+        "away": 2.38
       },
       "bookmakerCount": 25
     },
@@ -620,9 +412,9 @@
       "away": "Rayo Vallecano",
       "kickoff": "2026-12-12T15:15:00Z",
       "odds": {
-        "home": 1.71,
-        "draw": 4.5,
-        "away": 5.2
+        "home": 1.73,
+        "draw": 4.42,
+        "away": 5.3
       },
       "bookmakerCount": 21
     },
@@ -633,9 +425,9 @@
       "away": "Paris FC",
       "kickoff": "2026-12-12T16:15:00Z",
       "odds": {
-        "home": 1.49,
-        "draw": 5.6,
-        "away": 7
+        "home": 1.48,
+        "draw": 5.7,
+        "away": 6.9
       },
       "bookmakerCount": 22
     },
@@ -648,7 +440,7 @@
       "odds": {
         "home": 2.76,
         "draw": 3.65,
-        "away": 2.76
+        "away": 2.78
       },
       "bookmakerCount": 25
     },
@@ -659,9 +451,9 @@
       "away": "Chelsea",
       "kickoff": "2026-12-12T17:30:00Z",
       "odds": {
-        "home": 1.62,
-        "draw": 4.9,
-        "away": 5.9
+        "home": 1.65,
+        "draw": 4.8,
+        "away": 5.55
       },
       "bookmakerCount": 25
     },
@@ -672,9 +464,9 @@
       "away": "Barcelona",
       "kickoff": "2026-12-12T17:30:00Z",
       "odds": {
-        "home": 18,
-        "draw": 12,
-        "away": 1.2
+        "home": 20,
+        "draw": 13,
+        "away": 1.17
       },
       "bookmakerCount": 21
     },
@@ -685,7 +477,7 @@
       "away": "Eintracht Frankfurt",
       "kickoff": "2026-12-12T17:30:00Z",
       "odds": {
-        "home": 2.96,
+        "home": 2.98,
         "draw": 4.1,
         "away": 2.36
       },
@@ -698,9 +490,9 @@
       "away": "Bologna",
       "kickoff": "2026-12-12T19:45:00Z",
       "odds": {
-        "home": 1.64,
+        "home": 1.63,
         "draw": 4.4,
-        "away": 6.25
+        "away": 6.4
       },
       "bookmakerCount": 25
     },
@@ -711,9 +503,9 @@
       "away": "Strasbourg",
       "kickoff": "2026-12-12T19:45:00Z",
       "odds": {
-        "home": 4.4,
-        "draw": 4,
-        "away": 1.93
+        "home": 4.3,
+        "draw": 4.1,
+        "away": 1.97
       },
       "bookmakerCount": 22
     },
@@ -737,8 +529,8 @@
       "away": "Le Mans FC",
       "kickoff": "2026-12-12T19:45:00Z",
       "odds": {
-        "home": 2.88,
-        "draw": 3.7,
+        "home": 2.9,
+        "draw": 3.65,
         "away": 2.63
       },
       "bookmakerCount": 22
@@ -750,9 +542,9 @@
       "away": "RC Lens",
       "kickoff": "2026-12-12T19:45:00Z",
       "odds": {
-        "home": 2.5,
+        "home": 2.45,
         "draw": 3.8,
-        "away": 2.92
+        "away": 3.05
       },
       "bookmakerCount": 22
     },
@@ -764,7 +556,7 @@
       "kickoff": "2026-12-12T20:00:00Z",
       "odds": {
         "home": 1.44,
-        "draw": 5.9,
+        "draw": 6,
         "away": 7.4
       },
       "bookmakerCount": 21
@@ -776,7 +568,7 @@
       "away": "AS Roma",
       "kickoff": "2026-12-13T11:30:00Z",
       "odds": {
-        "home": 3.75,
+        "home": 3.85,
         "draw": 3.85,
         "away": 2.15
       },
@@ -802,7 +594,7 @@
       "away": "Bournemouth",
       "kickoff": "2026-12-13T14:00:00Z",
       "odds": {
-        "home": 1.65,
+        "home": 1.67,
         "draw": 4.4,
         "away": 6
       },
@@ -842,7 +634,7 @@
       "kickoff": "2026-12-13T14:00:00Z",
       "odds": {
         "home": 1.26,
-        "draw": 7.28,
+        "draw": 7.6,
         "away": 12.2
       },
       "bookmakerCount": 24
@@ -854,9 +646,9 @@
       "away": "Lille",
       "kickoff": "2026-12-13T14:00:00Z",
       "odds": {
-        "home": 3.3,
+        "home": 3.26,
         "draw": 3.3,
-        "away": 2.6
+        "away": 2.62
       },
       "bookmakerCount": 22
     },
@@ -869,7 +661,7 @@
       "odds": {
         "home": 2.55,
         "draw": 3.77,
-        "away": 2.9
+        "away": 2.98
       },
       "bookmakerCount": 23
     },
@@ -880,8 +672,8 @@
       "away": "Athletic Bilbao",
       "kickoff": "2026-12-13T15:15:00Z",
       "odds": {
-        "home": 3.5,
-        "draw": 3.52,
+        "home": 3.4,
+        "draw": 3.55,
         "away": 2.37
       },
       "bookmakerCount": 21
@@ -893,8 +685,8 @@
       "away": "Aalesund",
       "kickoff": "2026-12-13T16:00:00Z",
       "odds": {
-        "home": 1.5,
-        "draw": 5.6,
+        "home": 1.48,
+        "draw": 5.5,
         "away": 5.95
       },
       "bookmakerCount": 20
@@ -921,7 +713,7 @@
       "odds": {
         "home": 3.25,
         "draw": 4.5,
-        "away": 2.05
+        "away": 2.1
       },
       "bookmakerCount": 20
     },
@@ -936,7 +728,7 @@
         "draw": 9.1,
         "away": 15
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 20
     },
     {
       "id": "328ec44fa264ad90296641f17127cfd9",
@@ -945,9 +737,9 @@
       "away": "Kristiansund BK",
       "kickoff": "2026-12-13T16:00:00Z",
       "odds": {
-        "home": 4.3,
+        "home": 4.2,
         "draw": 4.55,
-        "away": 1.75
+        "away": 1.78
       },
       "bookmakerCount": 18
     },
@@ -971,9 +763,9 @@
       "away": "Tromso",
       "kickoff": "2026-12-13T16:00:00Z",
       "odds": {
-        "home": 2.72,
-        "draw": 3.8,
-        "away": 2.83
+        "home": 2.78,
+        "draw": 3.75,
+        "away": 2.55
       },
       "bookmakerCount": 20
     },
@@ -984,11 +776,11 @@
       "away": "Vålerenga",
       "kickoff": "2026-12-13T16:00:00Z",
       "odds": {
-        "home": 1.58,
-        "draw": 5.25,
-        "away": 5.75
+        "home": 1.64,
+        "draw": 5.1,
+        "away": 4.8
       },
-      "bookmakerCount": 17
+      "bookmakerCount": 18
     },
     {
       "id": "1500f530acbfb0418a5b192d23c0fb31",
@@ -1010,9 +802,9 @@
       "away": "Aston Villa",
       "kickoff": "2026-12-13T16:30:00Z",
       "odds": {
-        "home": 3.85,
-        "draw": 3.96,
-        "away": 2.02
+        "home": 3.95,
+        "draw": 3.9,
+        "away": 2.06
       },
       "bookmakerCount": 25
     },
@@ -1023,9 +815,9 @@
       "away": "Bayern Munich",
       "kickoff": "2026-12-13T16:30:00Z",
       "odds": {
-        "home": 5.8,
-        "draw": 5.4,
-        "away": 1.55
+        "home": 4.8,
+        "draw": 5.1,
+        "away": 1.68
       },
       "bookmakerCount": 23
     },
@@ -1036,9 +828,9 @@
       "away": "Fiorentina",
       "kickoff": "2026-12-13T17:00:00Z",
       "odds": {
-        "home": 5.8,
-        "draw": 4.3,
-        "away": 1.7
+        "home": 6.4,
+        "draw": 4.32,
+        "away": 1.65
       },
       "bookmakerCount": 25
     },
@@ -1050,8 +842,8 @@
       "kickoff": "2026-12-13T17:30:00Z",
       "odds": {
         "home": 1.65,
-        "draw": 4.37,
-        "away": 6.2
+        "draw": 4.5,
+        "away": 6.4
       },
       "bookmakerCount": 21
     },
@@ -1064,7 +856,7 @@
       "odds": {
         "home": 3.85,
         "draw": 4.5,
-        "away": 1.94
+        "away": 1.95
       },
       "bookmakerCount": 23
     },
@@ -1076,8 +868,8 @@
       "kickoff": "2026-12-13T19:00:00Z",
       "odds": {
         "home": 3.45,
-        "draw": 3.95,
-        "away": 2.17
+        "draw": 4,
+        "away": 2.18
       },
       "bookmakerCount": 25
     },
@@ -1089,7 +881,7 @@
       "kickoff": "2026-12-13T19:45:00Z",
       "odds": {
         "home": 2.45,
-        "draw": 3.55,
+        "draw": 3.6,
         "away": 3.35
       },
       "bookmakerCount": 24
@@ -1101,9 +893,9 @@
       "away": "Marseille",
       "kickoff": "2026-12-13T19:45:00Z",
       "odds": {
-        "home": 2.18,
+        "home": 2.26,
         "draw": 3.9,
-        "away": 3.41
+        "away": 3.4
       },
       "bookmakerCount": 22
     },
@@ -1115,7 +907,7 @@
       "kickoff": "2026-12-13T20:00:00Z",
       "odds": {
         "home": 1.19,
-        "draw": 10,
+        "draw": 10.5,
         "away": 18.5
       },
       "bookmakerCount": 21
@@ -1127,7 +919,7 @@
       "away": "Genoa",
       "kickoff": "2026-12-14T17:30:00Z",
       "odds": {
-        "home": 1.87,
+        "home": 1.88,
         "draw": 3.96,
         "away": 4.38
       },
@@ -1153,11 +945,11 @@
       "away": "Tottenham Hotspur",
       "kickoff": "2026-12-14T20:00:00Z",
       "odds": {
-        "home": 4.8,
+        "home": 4.9,
         "draw": 4,
-        "away": 1.83
+        "away": 1.82
       },
-      "bookmakerCount": 23
+      "bookmakerCount": 24
     },
     {
       "id": "1d1a2c119065ac2e071edcbb245bed65",
@@ -1167,8 +959,8 @@
       "kickoff": "2026-12-14T20:00:00Z",
       "odds": {
         "home": 2.74,
-        "draw": 3.38,
-        "away": 2.96
+        "draw": 3.4,
+        "away": 3
       },
       "bookmakerCount": 20
     },
@@ -1180,8 +972,8 @@
       "kickoff": "2026-12-18T17:30:00Z",
       "odds": {
         "home": 2.94,
-        "draw": 4.1,
-        "away": 2.4
+        "draw": 4.2,
+        "away": 2.42
       },
       "bookmakerCount": 16
     },
@@ -1192,11 +984,11 @@
       "away": "Werder Bremen",
       "kickoff": "2026-12-18T19:30:00Z",
       "odds": {
-        "home": 1.27,
-        "draw": 8,
-        "away": 10.8
+        "home": 1.26,
+        "draw": 8.5,
+        "away": 14
       },
-      "bookmakerCount": 10
+      "bookmakerCount": 16
     },
     {
       "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -1231,9 +1023,9 @@
       "away": "Real Racing Club de Santander",
       "kickoff": "2026-12-19T13:00:00Z",
       "odds": {
-        "home": 1.56,
-        "draw": 4.88,
-        "away": 6.21
+        "home": 1.59,
+        "draw": 4.7,
+        "away": 5.85
       },
       "bookmakerCount": 15
     },
@@ -1258,10 +1050,10 @@
       "kickoff": "2026-12-19T14:30:00Z",
       "odds": {
         "home": 1.84,
-        "draw": 4.21,
-        "away": 4.26
+        "draw": 4.35,
+        "away": 4.6
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 17
     },
     {
       "id": "89ba6600a4435ce9f3105249d817181f",
@@ -1274,7 +1066,7 @@
         "draw": 4.4,
         "away": 3.9
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 17
     },
     {
       "id": "93366399c3dcfe51628430ae56bb543d",
@@ -1285,9 +1077,9 @@
       "odds": {
         "home": 1.54,
         "draw": 5.33,
-        "away": 5.59
+        "away": 6.1
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 17
     },
     {
       "id": "49b6a52e56428849ae93399bf72cae75",
@@ -1296,11 +1088,11 @@
       "away": "Hamburger SV",
       "kickoff": "2026-12-19T14:30:00Z",
       "odds": {
-        "home": 2.1,
+        "home": 2.16,
         "draw": 4,
         "away": 3.6
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 17
     },
     {
       "id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -1311,7 +1103,7 @@
       "odds": {
         "home": 1.49,
         "draw": 5,
-        "away": 7.19
+        "away": 7.2
       },
       "bookmakerCount": 16
     },
@@ -1322,7 +1114,7 @@
       "away": "Fulham",
       "kickoff": "2026-12-19T15:00:00Z",
       "odds": {
-        "home": 1.94,
+        "home": 1.96,
         "draw": 3.75,
         "away": 4.36
       },
@@ -1400,11 +1192,11 @@
       "away": "Borussia Dortmund",
       "kickoff": "2026-12-19T17:30:00Z",
       "odds": {
-        "home": 2.34,
+        "home": 2.45,
         "draw": 4.2,
         "away": 2.95
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 16
     },
     {
       "id": "609b2e14389497dc5d19d823b8afba64",
@@ -1426,9 +1218,9 @@
       "away": "Real Sociedad",
       "kickoff": "2026-12-19T20:00:00Z",
       "odds": {
-        "home": 1.17,
-        "draw": 11.7,
-        "away": 21
+        "home": 1.19,
+        "draw": 10.2,
+        "away": 19.5
       },
       "bookmakerCount": 16
     },
@@ -1467,7 +1259,7 @@
       "odds": {
         "home": 1.43,
         "draw": 5.5,
-        "away": 8.4
+        "away": 8.2
       },
       "bookmakerCount": 16
     },
@@ -1493,7 +1285,7 @@
       "odds": {
         "home": 2.13,
         "draw": 3.58,
-        "away": 3.8
+        "away": 3.85
       },
       "bookmakerCount": 15
     },
@@ -1534,7 +1326,7 @@
         "draw": 4,
         "away": 3.3
       },
-      "bookmakerCount": 8
+      "bookmakerCount": 12
     },
     {
       "id": "26db0f34cd9185b4ee432fa46b96cbcb",
@@ -1573,7 +1365,7 @@
         "draw": 4.3,
         "away": 1.97
       },
-      "bookmakerCount": 8
+      "bookmakerCount": 10
     },
     {
       "id": "2876473402d898662157c4c2fbf7a033",
@@ -1582,8 +1374,8 @@
       "away": "Udinese",
       "kickoff": "2026-12-20T17:00:00Z",
       "odds": {
-        "home": 2.25,
-        "draw": 3.5,
+        "home": 2.28,
+        "draw": 3.44,
         "away": 3.55
       },
       "bookmakerCount": 13
@@ -1597,7 +1389,7 @@
       "odds": {
         "home": 1.84,
         "draw": 3.94,
-        "away": 4.8
+        "away": 4.9
       },
       "bookmakerCount": 16
     },
@@ -1608,7 +1400,7 @@
       "away": "Levante",
       "kickoff": "2026-12-20T17:30:00Z",
       "odds": {
-        "home": 2.4,
+        "home": 2.38,
         "draw": 3.47,
         "away": 3.33
       },
@@ -1625,7 +1417,7 @@
         "draw": 3.88,
         "away": 2.97
       },
-      "bookmakerCount": 8
+      "bookmakerCount": 10
     },
     {
       "id": "552b63b2a82982737926242c050629ef",
@@ -1638,7 +1430,7 @@
         "draw": 4.04,
         "away": 2.28
       },
-      "bookmakerCount": 13
+      "bookmakerCount": 15
     },
     {
       "id": "f39ad3b2d7ee539f8c661ce41b931a29",
@@ -1677,7 +1469,124 @@
         "draw": 3.76,
         "away": 3.51
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 15
+    },
+    {
+      "id": "c44277ff0597923c6275930c59af3302",
+      "league": "Ligue 1 - France",
+      "home": "Brest",
+      "away": "Marseille",
+      "kickoff": "2027-01-02T16:00:00Z",
+      "odds": {
+        "home": 2.98,
+        "draw": 3.76,
+        "away": 2.42
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "21f498137d04d93d35bf418f2a99467a",
+      "league": "Ligue 1 - France",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "odds": {
+        "home": 1.95,
+        "draw": 4.11,
+        "away": 4.57
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "4090dc4cb10ca182aaeceebaf1ec4eea",
+      "league": "Ligue 1 - France",
+      "home": "Toulouse",
+      "away": "Angers",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "odds": {
+        "home": 1.57,
+        "draw": 4.72,
+        "away": 5.96
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "8f6ffa84b862696e58ac925c172d29dc",
+      "league": "Ligue 1 - France",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "odds": {
+        "home": 1.84,
+        "draw": 3.79,
+        "away": 4.82
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "906346f7b6b9a79b8e1995cdcbfc8120",
+      "league": "Ligue 1 - France",
+      "home": "Troyes",
+      "away": "Rennes",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "odds": {
+        "home": 4.24,
+        "draw": 4.24,
+        "away": 2.06
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "16d4202a7f755779fa815ff5d73699b1",
+      "league": "Ligue 1 - France",
+      "home": "Le Mans FC",
+      "away": "Lyon",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "odds": {
+        "home": 4.42,
+        "draw": 4.08,
+        "away": 1.91
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "21a1e2ea6ee3772f08e760905c541ce9",
+      "league": "Ligue 1 - France",
+      "home": "Paris FC",
+      "away": "Le Havre",
+      "kickoff": "2027-01-03T16:15:00Z",
+      "odds": {
+        "home": 1.41,
+        "draw": 5.3,
+        "away": 8.6
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "98c1ced08a0ac8a0b3456f9d863eaae4",
+      "league": "Ligue 1 - France",
+      "home": "Lille",
+      "away": "Strasbourg",
+      "kickoff": "2027-01-03T16:15:00Z",
+      "odds": {
+        "home": 1.87,
+        "draw": 4.04,
+        "away": 4.59
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "38cfbed2cdabbe641819359c89c516a3",
+      "league": "Ligue 1 - France",
+      "home": "RC Lens",
+      "away": "Paris Saint Germain",
+      "kickoff": "2027-01-03T19:45:00Z",
+      "odds": {
+        "home": 4.83,
+        "draw": 4.83,
+        "away": 1.68
+      },
+      "bookmakerCount": 10
     }
   ]
 }
