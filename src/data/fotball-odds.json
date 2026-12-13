@@ -1,358 +1,7 @@
 {
-  "generatedAt": "2026-12-12T22:06:11.632Z",
+  "generatedAt": "2026-12-13T21:29:37.006Z",
   "source": "The Odds API (https://the-odds-api.com)",
   "matches": [
-    {
-      "id": "e13b3fcbc90c658c72551d15ac24dbff",
-      "league": "Serie A - Italy",
-      "home": "Lazio",
-      "away": "AS Roma",
-      "kickoff": "2026-12-13T11:30:00Z",
-      "odds": {
-        "home": 3.75,
-        "draw": 3.9,
-        "away": 2.12
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
-      "league": "La Liga - Spain",
-      "home": "Atlético Madrid",
-      "away": "Valencia",
-      "kickoff": "2026-12-13T13:00:00Z",
-      "odds": {
-        "home": 1.4,
-        "draw": 5.4,
-        "away": 10
-      },
-      "bookmakerCount": 20
-    },
-    {
-      "id": "2c8e89da011b4cea07b855999e1af51d",
-      "league": "EPL",
-      "home": "Arsenal",
-      "away": "Bournemouth",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "odds": {
-        "home": 1.68,
-        "draw": 4.24,
-        "away": 5.8
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "4ca33aecfb8b326b3972b8d72f3ee179",
-      "league": "EPL",
-      "home": "Brighton and Hove Albion",
-      "away": "Everton",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "odds": {
-        "home": 1.81,
-        "draw": 4.16,
-        "away": 5.08
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "34d1c7380c6c304f12e434c3c87e430f",
-      "league": "EPL",
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "odds": {
-        "home": 4,
-        "draw": 3.31,
-        "away": 2.45
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "a58eaac8980a07528ed33f8cca1c581b",
-      "league": "Serie A - Italy",
-      "home": "Inter Milan",
-      "away": "Torino",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "odds": {
-        "home": 1.28,
-        "draw": 7.5,
-        "away": 12.5
-      },
-      "bookmakerCount": 24
-    },
-    {
-      "id": "3403ebd7d24ba00a0205b0cca08611cf",
-      "league": "Ligue 1 - France",
-      "home": "Lorient",
-      "away": "Lille",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "odds": {
-        "home": 3.2,
-        "draw": 3.3,
-        "away": 2.58
-      },
-      "bookmakerCount": 22
-    },
-    {
-      "id": "dba24353ff38d17b5b91f4394c6fbec9",
-      "league": "Bundesliga - Germany",
-      "home": "FSV Mainz 05",
-      "away": "SC Freiburg",
-      "kickoff": "2026-12-13T14:30:00Z",
-      "odds": {
-        "home": 2.58,
-        "draw": 3.78,
-        "away": 2.93
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "fa2083aa036ed501e5e8290041f38046",
-      "league": "La Liga - Spain",
-      "home": "Deportivo La Coruña",
-      "away": "Athletic Bilbao",
-      "kickoff": "2026-12-13T15:15:00Z",
-      "odds": {
-        "home": 3.55,
-        "draw": 3.65,
-        "away": 2.29
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "d7e38959fb4a35b660ef204d8ca7e40a",
-      "league": "Eliteserien - Norway",
-      "home": "SK Brann",
-      "away": "Aalesund",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 1.56,
-        "draw": 5.4,
-        "away": 5.45
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "a052cfb45a4deaf201bdaeb7cbbc3624",
-      "league": "Eliteserien - Norway",
-      "home": "Bodø/Glimt",
-      "away": "Sarpsborg FK",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 1.13,
-        "draw": 12.6,
-        "away": 23
-      },
-      "bookmakerCount": 20
-    },
-    {
-      "id": "637670b62333da26f3db3c67268014f5",
-      "league": "Eliteserien - Norway",
-      "home": "Fredrikstad FK",
-      "away": "Molde",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 3.18,
-        "draw": 4.6,
-        "away": 2.08
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "27e9988cdbe051d9d92627e086c99246",
-      "league": "Eliteserien - Norway",
-      "home": "Viking FK",
-      "away": "HamKam",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 1.2,
-        "draw": 9.2,
-        "away": 16
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "328ec44fa264ad90296641f17127cfd9",
-      "league": "Eliteserien - Norway",
-      "home": "IK Start",
-      "away": "Kristiansund BK",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 4.2,
-        "draw": 4.4,
-        "away": 1.81
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "57ca6dd3050d79fb4c52c925208d71b3",
-      "league": "Eliteserien - Norway",
-      "home": "Rosenborg",
-      "away": "KFUM",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 1.2,
-        "draw": 8.8,
-        "away": 15
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "0474b323da75b7c509582b1caea9646f",
-      "league": "Eliteserien - Norway",
-      "home": "Lillestrom",
-      "away": "Tromso",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 2.77,
-        "draw": 3.85,
-        "away": 2.64
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "c107b41b607e18ee6c35fb41b672158b",
-      "league": "Eliteserien - Norway",
-      "home": "Sandefjord",
-      "away": "Vålerenga",
-      "kickoff": "2026-12-13T16:00:00Z",
-      "odds": {
-        "home": 1.7,
-        "draw": 5,
-        "away": 4.51
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "1500f530acbfb0418a5b192d23c0fb31",
-      "league": "Ligue 1 - France",
-      "home": "Rennes",
-      "away": "AS Monaco",
-      "kickoff": "2026-12-13T16:15:00Z",
-      "odds": {
-        "home": 2.43,
-        "draw": 3.82,
-        "away": 3.05
-      },
-      "bookmakerCount": 22
-    },
-    {
-      "id": "df7807df6be2c01cc46b590122c1cd7c",
-      "league": "EPL",
-      "home": "Coventry City",
-      "away": "Aston Villa",
-      "kickoff": "2026-12-13T16:30:00Z",
-      "odds": {
-        "home": 4.2,
-        "draw": 3.8,
-        "away": 2.02
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "5f1e91629baa58dae637cf7083427401",
-      "league": "Bundesliga - Germany",
-      "home": "TSG Hoffenheim",
-      "away": "Bayern Munich",
-      "kickoff": "2026-12-13T16:30:00Z",
-      "odds": {
-        "home": 4.2,
-        "draw": 4.6,
-        "away": 1.93
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "f6f4ca507cfce97686f1805091e6e4d2",
-      "league": "Serie A - Italy",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "kickoff": "2026-12-13T17:00:00Z",
-      "odds": {
-        "home": 6.2,
-        "draw": 4.32,
-        "away": 1.65
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "b3903b03cf419718be3c7cdb35cc803d",
-      "league": "La Liga - Spain",
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "kickoff": "2026-12-13T17:30:00Z",
-      "odds": {
-        "home": 1.6,
-        "draw": 4.5,
-        "away": 6.6
-      },
-      "bookmakerCount": 21
-    },
-    {
-      "id": "142ab5c4e101ef1b5f5213d6d686ef2e",
-      "league": "Bundesliga - Germany",
-      "home": "Werder Bremen",
-      "away": "Bayer Leverkusen",
-      "kickoff": "2026-12-13T18:30:00Z",
-      "odds": {
-        "home": 3.9,
-        "draw": 4.41,
-        "away": 1.94
-      },
-      "bookmakerCount": 23
-    },
-    {
-      "id": "547d4be26857a5298eebdcb3e90b2ffa",
-      "league": "EPL",
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "kickoff": "2026-12-13T19:00:00Z",
-      "odds": {
-        "home": 3.4,
-        "draw": 3.95,
-        "away": 2.22
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "39dfae8b536841370e74bd5579c9808b",
-      "league": "Serie A - Italy",
-      "home": "Napoli",
-      "away": "AC Milan",
-      "kickoff": "2026-12-13T19:45:00Z",
-      "odds": {
-        "home": 2.42,
-        "draw": 3.58,
-        "away": 3.25
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "db66ca98c55cc867b1bec7b9522dd070",
-      "league": "Ligue 1 - France",
-      "home": "Lyon",
-      "away": "Marseille",
-      "kickoff": "2026-12-13T19:45:00Z",
-      "odds": {
-        "home": 2.25,
-        "draw": 3.8,
-        "away": 3.5
-      },
-      "bookmakerCount": 22
-    },
-    {
-      "id": "b0e098cb07f4916a905fbc0863b15492",
-      "league": "La Liga - Spain",
-      "home": "Real Madrid",
-      "away": "CA Osasuna",
-      "kickoff": "2026-12-13T20:00:00Z",
-      "odds": {
-        "home": 1.16,
-        "draw": 12.5,
-        "away": 25
-      },
-      "bookmakerCount": 21
-    },
     {
       "id": "782e788027c3b83404872cc28710d661",
       "league": "Serie A - Italy",
@@ -360,9 +9,9 @@
       "away": "Genoa",
       "kickoff": "2026-12-14T17:30:00Z",
       "odds": {
-        "home": 1.87,
+        "home": 1.88,
         "draw": 4,
-        "away": 4.5
+        "away": 4.4
       },
       "bookmakerCount": 24
     },
@@ -375,7 +24,7 @@
       "odds": {
         "home": 1.44,
         "draw": 5.2,
-        "away": 8.5
+        "away": 9
       },
       "bookmakerCount": 24
     },
@@ -386,9 +35,9 @@
       "away": "Tottenham Hotspur",
       "kickoff": "2026-12-14T20:00:00Z",
       "odds": {
-        "home": 4.75,
-        "draw": 3.9,
-        "away": 1.89
+        "home": 4.9,
+        "draw": 3.85,
+        "away": 1.87
       },
       "bookmakerCount": 24
     },
@@ -399,8 +48,8 @@
       "away": "Celta Vigo",
       "kickoff": "2026-12-14T20:00:00Z",
       "odds": {
-        "home": 2.74,
-        "draw": 3.38,
+        "home": 2.7,
+        "draw": 3.3,
         "away": 3.05
       },
       "bookmakerCount": 21
@@ -412,11 +61,11 @@
       "away": "Lazio",
       "kickoff": "2026-12-18T17:30:00Z",
       "odds": {
-        "home": 2.94,
+        "home": 2.91,
         "draw": 4.1,
         "away": 2.42
       },
-      "bookmakerCount": 20
+      "bookmakerCount": 24
     },
     {
       "id": "026080c40e97796947786400a5843ec9",
@@ -425,11 +74,11 @@
       "away": "Werder Bremen",
       "kickoff": "2026-12-18T19:30:00Z",
       "odds": {
-        "home": 1.34,
-        "draw": 7.1,
-        "away": 9.2
+        "home": 1.41,
+        "draw": 6.6,
+        "away": 7.8
       },
-      "bookmakerCount": 20
+      "bookmakerCount": 23
     },
     {
       "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -438,11 +87,11 @@
       "away": "Inter Milan",
       "kickoff": "2026-12-18T19:45:00Z",
       "odds": {
-        "home": 9.6,
-        "draw": 6.2,
+        "home": 9.5,
+        "draw": 6.4,
         "away": 1.34
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 23
     },
     {
       "id": "fc73f0c76cc7c7d2a4c371486578dddd",
@@ -451,11 +100,11 @@
       "away": "Newcastle United",
       "kickoff": "2026-12-19T12:30:00Z",
       "odds": {
-        "home": 1.98,
-        "draw": 4.25,
+        "home": 1.99,
+        "draw": 4.2,
         "away": 4
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "4e063d889e9d5d8bc623315204500961",
@@ -464,11 +113,11 @@
       "away": "Real Racing Club de Santander",
       "kickoff": "2026-12-19T13:00:00Z",
       "odds": {
-        "home": 1.59,
-        "draw": 5.1,
-        "away": 6.2
+        "home": 1.55,
+        "draw": 5,
+        "away": 6.21
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 20
     },
     {
       "id": "b857ec611e5bcede079ed808e01ddc22",
@@ -477,11 +126,11 @@
       "away": "Parma",
       "kickoff": "2026-12-19T14:00:00Z",
       "odds": {
-        "home": 1.83,
-        "draw": 4.07,
-        "away": 4.46
+        "home": 1.92,
+        "draw": 3.93,
+        "away": 4.53
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "592b678b0f51776333175cc4990ca4fd",
@@ -490,11 +139,11 @@
       "away": "1. FC Köln",
       "kickoff": "2026-12-19T14:30:00Z",
       "odds": {
-        "home": 1.84,
-        "draw": 4.25,
-        "away": 4.6
+        "home": 1.87,
+        "draw": 4.21,
+        "away": 4.4
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 23
     },
     {
       "id": "89ba6600a4435ce9f3105249d817181f",
@@ -503,11 +152,11 @@
       "away": "SC Paderborn",
       "kickoff": "2026-12-19T14:30:00Z",
       "odds": {
-        "home": 1.83,
-        "draw": 4.6,
-        "away": 4.5
+        "home": 1.77,
+        "draw": 4.8,
+        "away": 4.6
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 23
     },
     {
       "id": "93366399c3dcfe51628430ae56bb543d",
@@ -517,10 +166,10 @@
       "kickoff": "2026-12-19T14:30:00Z",
       "odds": {
         "home": 1.55,
-        "draw": 5.4,
-        "away": 5.59
+        "draw": 5.8,
+        "away": 5.9
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 23
     },
     {
       "id": "49b6a52e56428849ae93399bf72cae75",
@@ -530,10 +179,10 @@
       "kickoff": "2026-12-19T14:30:00Z",
       "odds": {
         "home": 1.97,
-        "draw": 4.2,
-        "away": 4
+        "draw": 4.1,
+        "away": 3.9
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 23
     },
     {
       "id": "f5e520d67f4c776f3b24ba967e835d4c",
@@ -542,11 +191,11 @@
       "away": "Coventry City",
       "kickoff": "2026-12-19T15:00:00Z",
       "odds": {
-        "home": 1.49,
-        "draw": 5,
-        "away": 7.5
+        "home": 1.46,
+        "draw": 5.3,
+        "away": 8.2
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "66284619d2539becc21eabc92bcfdc67",
@@ -557,9 +206,9 @@
       "odds": {
         "home": 1.93,
         "draw": 3.85,
-        "away": 4.7
+        "away": 4.8
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -568,11 +217,11 @@
       "away": "Hull City",
       "kickoff": "2026-12-19T15:00:00Z",
       "odds": {
-        "home": 1.24,
-        "draw": 8.1,
+        "home": 1.23,
+        "draw": 8.2,
         "away": 14.1
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "3e1b08cd98612c721defb58a375b1920",
@@ -583,9 +232,9 @@
       "odds": {
         "home": 2.27,
         "draw": 3.48,
-        "away": 3.5
+        "away": 3.55
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 20
     },
     {
       "id": "63ec986b44f57f7b3ac8236fcb1f5436",
@@ -595,10 +244,10 @@
       "kickoff": "2026-12-19T17:00:00Z",
       "odds": {
         "home": 2.7,
-        "draw": 3.75,
-        "away": 2.75
+        "draw": 3.65,
+        "away": 2.8
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -607,11 +256,11 @@
       "away": "Tottenham Hotspur",
       "kickoff": "2026-12-19T17:30:00Z",
       "odds": {
-        "home": 1.88,
-        "draw": 4.21,
-        "away": 4.32
+        "home": 2,
+        "draw": 4.01,
+        "away": 3.85
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "031ed5df797e224f00ff459e454c7013",
@@ -620,11 +269,11 @@
       "away": "Villarreal",
       "kickoff": "2026-12-19T17:30:00Z",
       "odds": {
-        "home": 2.95,
+        "home": 2.98,
         "draw": 3.71,
         "away": 2.45
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 21
     },
     {
       "id": "97932228df42d4a81f22f3863058756c",
@@ -633,11 +282,11 @@
       "away": "Borussia Dortmund",
       "kickoff": "2026-12-19T17:30:00Z",
       "odds": {
-        "home": 2.4,
-        "draw": 4.3,
-        "away": 3
+        "home": 2.34,
+        "draw": 4.2,
+        "away": 2.96
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 23
     },
     {
       "id": "609b2e14389497dc5d19d823b8afba64",
@@ -646,11 +295,11 @@
       "away": "Juventus",
       "kickoff": "2026-12-19T19:45:00Z",
       "odds": {
-        "home": 2.05,
-        "draw": 3.85,
-        "away": 4.02
+        "home": 2.04,
+        "draw": 3.75,
+        "away": 4.1
       },
-      "bookmakerCount": 19
+      "bookmakerCount": 24
     },
     {
       "id": "c12d606772a0fb6a8391f1fb99b89f91",
@@ -659,11 +308,11 @@
       "away": "Real Sociedad",
       "kickoff": "2026-12-19T20:00:00Z",
       "odds": {
-        "home": 1.17,
-        "draw": 11,
-        "away": 19.5
+        "home": 1.15,
+        "draw": 11.5,
+        "away": 20
       },
-      "bookmakerCount": 17
+      "bookmakerCount": 21
     },
     {
       "id": "14c4687a6704cdfd2e1fbec6e1830d9d",
@@ -674,9 +323,9 @@
       "odds": {
         "home": 2.42,
         "draw": 3.45,
-        "away": 3.22
+        "away": 3.25
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 22
     },
     {
       "id": "28bfbdee12aebdbb2d7447d3b355f1ef",
@@ -686,10 +335,10 @@
       "kickoff": "2026-12-20T13:00:00Z",
       "odds": {
         "home": 1.68,
-        "draw": 4.21,
+        "draw": 4.3,
         "away": 5.6
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 20
     },
     {
       "id": "e659a79df5633ddadf312a6330fbc67b",
@@ -698,11 +347,11 @@
       "away": "Ipswich Town",
       "kickoff": "2026-12-20T14:00:00Z",
       "odds": {
-        "home": 1.43,
-        "draw": 5.6,
-        "away": 9
+        "home": 1.4,
+        "draw": 5.8,
+        "away": 9.4
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 22
     },
     {
       "id": "d77966ec6ba0c8de6c15541c939b1485",
@@ -711,11 +360,11 @@
       "away": "Crystal Palace",
       "kickoff": "2026-12-20T14:00:00Z",
       "odds": {
-        "home": 2.2,
-        "draw": 3.55,
-        "away": 3.65
+        "home": 2.32,
+        "draw": 3.51,
+        "away": 3.45
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 21
     },
     {
       "id": "4f187b95a94aa710c1110225c05a7313",
@@ -726,9 +375,9 @@
       "odds": {
         "home": 2.13,
         "draw": 3.58,
-        "away": 3.85
+        "away": 3.95
       },
-      "bookmakerCount": 17
+      "bookmakerCount": 21
     },
     {
       "id": "e00b62b544ba4129ded230c9b0070d16",
@@ -738,10 +387,10 @@
       "kickoff": "2026-12-20T14:00:00Z",
       "odds": {
         "home": 2.18,
-        "draw": 3.5,
-        "away": 4.01
+        "draw": 3.45,
+        "away": 4.21
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 22
     },
     {
       "id": "3696f180e157affafd42bcf81e2e1f5f",
@@ -752,9 +401,9 @@
       "odds": {
         "home": 2.4,
         "draw": 3.65,
-        "away": 3.13
+        "away": 3.2
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 22
     },
     {
       "id": "ee0009f28c6f14f1b2a19ced97417757",
@@ -764,10 +413,10 @@
       "kickoff": "2026-12-20T14:30:00Z",
       "odds": {
         "home": 2.2,
-        "draw": 4,
-        "away": 3.3
+        "draw": 4.1,
+        "away": 3.39
       },
-      "bookmakerCount": 17
+      "bookmakerCount": 21
     },
     {
       "id": "26db0f34cd9185b4ee432fa46b96cbcb",
@@ -776,11 +425,11 @@
       "away": "Atlético Madrid",
       "kickoff": "2026-12-20T15:15:00Z",
       "odds": {
-        "home": 4.4,
+        "home": 4.3,
         "draw": 3.71,
         "away": 1.98
       },
-      "bookmakerCount": 15
+      "bookmakerCount": 19
     },
     {
       "id": "62a071dd8ec7c330800083b0cec9f74c",
@@ -789,11 +438,11 @@
       "away": "Manchester United",
       "kickoff": "2026-12-20T16:30:00Z",
       "odds": {
-        "home": 1.53,
-        "draw": 5,
-        "away": 6.8
+        "home": 1.48,
+        "draw": 5.4,
+        "away": 8.4
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 21
     },
     {
       "id": "2e239394231e332cde58e71075761dab",
@@ -802,11 +451,11 @@
       "away": "TSG Hoffenheim",
       "kickoff": "2026-12-20T16:30:00Z",
       "odds": {
-        "home": 3.95,
-        "draw": 4.35,
-        "away": 1.97
+        "home": 4.07,
+        "draw": 4.5,
+        "away": 1.88
       },
-      "bookmakerCount": 17
+      "bookmakerCount": 21
     },
     {
       "id": "2876473402d898662157c4c2fbf7a033",
@@ -819,7 +468,7 @@
         "draw": 3.44,
         "away": 3.6
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 22
     },
     {
       "id": "b6df888a4e89e3e431437e7d5bc8c56b",
@@ -830,9 +479,9 @@
       "odds": {
         "home": 1.84,
         "draw": 3.94,
-        "away": 4.8
+        "away": 4.9
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 20
     },
     {
       "id": "e37452b3e3fadd50727efd890672c99b",
@@ -841,11 +490,11 @@
       "away": "Levante",
       "kickoff": "2026-12-20T17:30:00Z",
       "odds": {
-        "home": 2.38,
-        "draw": 3.47,
-        "away": 3.33
+        "home": 2.48,
+        "draw": 3.38,
+        "away": 3.23
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 20
     },
     {
       "id": "005d267794d4bac59dfb8b4e7231c828",
@@ -854,11 +503,11 @@
       "away": "Borussia Monchengladbach",
       "kickoff": "2026-12-20T18:30:00Z",
       "odds": {
-        "home": 2.37,
-        "draw": 4,
-        "away": 3.1
+        "home": 2.25,
+        "draw": 3.96,
+        "away": 3.3
       },
-      "bookmakerCount": 17
+      "bookmakerCount": 20
     },
     {
       "id": "552b63b2a82982737926242c050629ef",
@@ -867,11 +516,11 @@
       "away": "Napoli",
       "kickoff": "2026-12-20T19:45:00Z",
       "odds": {
-        "home": 3.1,
-        "draw": 4.1,
+        "home": 3.05,
+        "draw": 4.04,
         "away": 2.28
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 22
     },
     {
       "id": "f39ad3b2d7ee539f8c661ce41b931a29",
@@ -881,10 +530,10 @@
       "kickoff": "2026-12-20T20:00:00Z",
       "odds": {
         "home": 10,
-        "draw": 7,
-        "away": 1.37
+        "draw": 6.6,
+        "away": 1.35
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 20
     },
     {
       "id": "99bda48fd8bed04e7157ac15a1b50a9a",
@@ -893,11 +542,11 @@
       "away": "Aston Villa",
       "kickoff": "2026-12-21T20:00:00Z",
       "odds": {
-        "home": 1.99,
-        "draw": 4.1,
+        "home": 2.04,
+        "draw": 4,
         "away": 3.78
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 20
     },
     {
       "id": "757d17128db67ba3b3eb351149229ff8",
@@ -906,11 +555,11 @@
       "away": "Real Betis",
       "kickoff": "2026-12-21T20:00:00Z",
       "odds": {
-        "home": 2.17,
-        "draw": 3.76,
+        "home": 2.16,
+        "draw": 3.85,
         "away": 3.5
       },
-      "bookmakerCount": 15
+      "bookmakerCount": 17
     },
     {
       "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -919,11 +568,11 @@
       "away": "Leeds United",
       "kickoff": "2026-12-26T12:30:00Z",
       "odds": {
-        "home": 2.55,
-        "draw": 3.65,
-        "away": 2.87
+        "home": 2.4,
+        "draw": 3.58,
+        "away": 3.2
       },
-      "bookmakerCount": 10
+      "bookmakerCount": 12
     },
     {
       "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
@@ -934,9 +583,9 @@
       "odds": {
         "home": 2.28,
         "draw": 3.63,
-        "away": 3.31
+        "away": 3.4
       },
-      "bookmakerCount": 9
+      "bookmakerCount": 12
     },
     {
       "id": "a9308d139486c3c9767c76add61aada4",
@@ -945,11 +594,11 @@
       "away": "Brentford",
       "kickoff": "2026-12-26T15:00:00Z",
       "odds": {
-        "home": 4.67,
-        "draw": 4.31,
-        "away": 1.76
+        "home": 4.05,
+        "draw": 4.1,
+        "away": 1.93
       },
-      "bookmakerCount": 10
+      "bookmakerCount": 12
     },
     {
       "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
@@ -958,11 +607,11 @@
       "away": "Brighton and Hove Albion",
       "kickoff": "2026-12-26T15:00:00Z",
       "odds": {
-        "home": 4.21,
-        "draw": 3.9,
-        "away": 1.92
+        "home": 3.62,
+        "draw": 3.69,
+        "away": 2.14
       },
-      "bookmakerCount": 10
+      "bookmakerCount": 12
     },
     {
       "id": "7064340b123ba9c9621fc6e531258efa",
@@ -971,11 +620,141 @@
       "away": "Sunderland",
       "kickoff": "2026-12-26T15:00:00Z",
       "odds": {
-        "home": 2.2,
-        "draw": 3.49,
-        "away": 3.65
+        "home": 2.09,
+        "draw": 3.47,
+        "away": 4.03
+      },
+      "bookmakerCount": 12
+    },
+    {
+      "id": "680ffa7384c1137e4ff2049506e55af2",
+      "league": "EPL",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "odds": {
+        "home": 5.9,
+        "draw": 4.6,
+        "away": 1.61
+      },
+      "bookmakerCount": 12
+    },
+    {
+      "id": "ea74062cacb8d0c5b9267b578f2c63db",
+      "league": "EPL",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "odds": {
+        "home": 4.1,
+        "draw": 4.16,
+        "away": 1.92
+      },
+      "bookmakerCount": 12
+    },
+    {
+      "id": "35e5fdddd98872b3c4efe4a58ce46563",
+      "league": "EPL",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "kickoff": "2026-12-27T14:00:00Z",
+      "odds": {
+        "home": 4.26,
+        "draw": 4.26,
+        "away": 1.83
+      },
+      "bookmakerCount": 12
+    },
+    {
+      "id": "5b74cd66d034e40568553b0e702b69f1",
+      "league": "EPL",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "odds": {
+        "home": 2.17,
+        "draw": 3.69,
+        "away": 3.53
+      },
+      "bookmakerCount": 12
+    },
+    {
+      "id": "66cb0f1b125af7ca4659af3183762b24",
+      "league": "EPL",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "odds": {
+        "home": 7.38,
+        "draw": 4.88,
+        "away": 1.48
+      },
+      "bookmakerCount": 11
+    },
+    {
+      "id": "af77ba575e7ab544baf7f063b89d1d3c",
+      "league": "Serie A - Italy",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "kickoff": "2027-01-02T11:30:00Z",
+      "odds": {
+        "home": 2.89,
+        "draw": 3.19,
+        "away": 2.81
       },
       "bookmakerCount": 10
+    },
+    {
+      "id": "ff08e916069f446df13d7d0f27d89022",
+      "league": "La Liga - Spain",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "kickoff": "2027-01-02T13:00:00Z",
+      "odds": {
+        "home": 4.8,
+        "draw": 4,
+        "away": 1.91
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "league": "Serie A - Italy",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "odds": {
+        "home": 2.98,
+        "draw": 3.62,
+        "away": 2.48
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "league": "Serie A - Italy",
+      "home": "Torino",
+      "away": "Venezia",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "odds": {
+        "home": 2.42,
+        "draw": 3.46,
+        "away": 3.19
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+      "league": "La Liga - Spain",
+      "home": "Levante",
+      "away": "Valencia",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "odds": {
+        "home": 2.47,
+        "draw": 3.5,
+        "away": 3.08
+      },
+      "bookmakerCount": 11
     },
     {
       "id": "c44277ff0597923c6275930c59af3302",
@@ -985,10 +764,62 @@
       "kickoff": "2027-01-02T16:00:00Z",
       "odds": {
         "home": 2.83,
-        "draw": 3.67,
+        "draw": 3.75,
         "away": 2.65
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
+    },
+    {
+      "id": "548e3a827dcbe0ca258fc8b87c6cf651",
+      "league": "Serie A - Italy",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "kickoff": "2027-01-02T17:00:00Z",
+      "odds": {
+        "home": 1.4,
+        "draw": 6,
+        "away": 7.75
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "34def6f4750119856258d02831d6c9ea",
+      "league": "La Liga - Spain",
+      "home": "Real Sociedad",
+      "away": "CA Osasuna",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "odds": {
+        "home": 1.91,
+        "draw": 3.92,
+        "away": 4.4
+      },
+      "bookmakerCount": 11
+    },
+    {
+      "id": "c56867f3f674ea9250a42bfb53903091",
+      "league": "Serie A - Italy",
+      "home": "Monza",
+      "away": "AC Milan",
+      "kickoff": "2027-01-02T19:45:00Z",
+      "odds": {
+        "home": 5.66,
+        "draw": 4.5,
+        "away": 1.65
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "4702c08839779282168d2aa43c5574e3",
+      "league": "La Liga - Spain",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "odds": {
+        "home": 11,
+        "draw": 7.13,
+        "away": 1.31
+      },
+      "bookmakerCount": 11
     },
     {
       "id": "21f498137d04d93d35bf418f2a99467a",
@@ -998,10 +829,10 @@
       "kickoff": "2027-01-02T20:00:00Z",
       "odds": {
         "home": 2.02,
-        "draw": 3.8,
-        "away": 3.9
+        "draw": 3.85,
+        "away": 4
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "4090dc4cb10ca182aaeceebaf1ec4eea",
@@ -1012,9 +843,9 @@
       "odds": {
         "home": 1.6,
         "draw": 4.7,
-        "away": 6.1
+        "away": 6.4
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "8f6ffa84b862696e58ac925c172d29dc",
@@ -1024,10 +855,10 @@
       "kickoff": "2027-01-02T20:00:00Z",
       "odds": {
         "home": 1.84,
-        "draw": 3.79,
+        "draw": 3.9,
         "away": 4.82
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "906346f7b6b9a79b8e1995cdcbfc8120",
@@ -1036,11 +867,63 @@
       "away": "Rennes",
       "kickoff": "2027-01-02T20:00:00Z",
       "odds": {
-        "home": 3.54,
-        "draw": 3.72,
+        "home": 3.6,
+        "draw": 3.8,
         "away": 2.21
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
+    },
+    {
+      "id": "4a44ba4af189b53114dec27d2732e98e",
+      "league": "Serie A - Italy",
+      "home": "Inter Milan",
+      "away": "Sassuolo",
+      "kickoff": "2027-01-03T11:30:00Z",
+      "odds": {
+        "home": 1.25,
+        "draw": 8.2,
+        "away": 12
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "53155e04237a95a51fdf43b877839d10",
+      "league": "La Liga - Spain",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "kickoff": "2027-01-03T13:00:00Z",
+      "odds": {
+        "home": 2.01,
+        "draw": 3.95,
+        "away": 3.92
+      },
+      "bookmakerCount": 11
+    },
+    {
+      "id": "59cacc326bd8d731bcd2319bd9a58cd2",
+      "league": "Serie A - Italy",
+      "home": "Udinese",
+      "away": "Atalanta BC",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "odds": {
+        "home": 3.42,
+        "draw": 3.83,
+        "away": 2.16
+      },
+      "bookmakerCount": 9
+    },
+    {
+      "id": "e38c9cf0c412a729c225fa2b844f4ee4",
+      "league": "Serie A - Italy",
+      "home": "Como",
+      "away": "Lecce",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "odds": {
+        "home": 1.31,
+        "draw": 6.5,
+        "away": 10.8
+      },
+      "bookmakerCount": 10
     },
     {
       "id": "16d4202a7f755779fa815ff5d73699b1",
@@ -1050,10 +933,23 @@
       "kickoff": "2027-01-03T14:00:00Z",
       "odds": {
         "home": 4.42,
-        "draw": 3.67,
+        "draw": 3.8,
         "away": 1.97
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
+    },
+    {
+      "id": "fc024ad509a94c943ee4a8f95afbd47a",
+      "league": "La Liga - Spain",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "kickoff": "2027-01-03T15:15:00Z",
+      "odds": {
+        "home": 1.12,
+        "draw": 15,
+        "away": 26
+      },
+      "bookmakerCount": 11
     },
     {
       "id": "21a1e2ea6ee3772f08e760905c541ce9",
@@ -1063,10 +959,10 @@
       "kickoff": "2027-01-03T16:15:00Z",
       "odds": {
         "home": 1.41,
-        "draw": 5.5,
-        "away": 8.6
+        "draw": 5.6,
+        "away": 9.5
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "98c1ced08a0ac8a0b3456f9d863eaae4",
@@ -1076,10 +972,62 @@
       "kickoff": "2027-01-03T16:15:00Z",
       "odds": {
         "home": 1.85,
-        "draw": 3.81,
+        "draw": 3.95,
         "away": 4.72
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
+    },
+    {
+      "id": "a4b6f876d00cf267fe28f4bca33b3f4e",
+      "league": "Serie A - Italy",
+      "home": "Parma",
+      "away": "Napoli",
+      "kickoff": "2027-01-03T17:00:00Z",
+      "odds": {
+        "home": 6.95,
+        "draw": 4.8,
+        "away": 1.51
+      },
+      "bookmakerCount": 9
+    },
+    {
+      "id": "b5903f892ee330960d3215c42390d6af",
+      "league": "La Liga - Spain",
+      "home": "Real Racing Club de Santander",
+      "away": "Athletic Bilbao",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "odds": {
+        "home": 4.64,
+        "draw": 4.54,
+        "away": 1.92
+      },
+      "bookmakerCount": 11
+    },
+    {
+      "id": "b8be5d6fc3274b3e4ab7f0d8b405a186",
+      "league": "La Liga - Spain",
+      "home": "Málaga",
+      "away": "Elche CF",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "odds": {
+        "home": 2.79,
+        "draw": 3.65,
+        "away": 3.1
+      },
+      "bookmakerCount": 11
+    },
+    {
+      "id": "b55726d50de69aed81b7f557d280e5fe",
+      "league": "Serie A - Italy",
+      "home": "Bologna",
+      "away": "Juventus",
+      "kickoff": "2027-01-03T19:45:00Z",
+      "odds": {
+        "home": 3.73,
+        "draw": 3.55,
+        "away": 2.21
+      },
+      "bookmakerCount": 9
     },
     {
       "id": "38cfbed2cdabbe641819359c89c516a3",
@@ -1088,11 +1036,37 @@
       "away": "Paris Saint Germain",
       "kickoff": "2027-01-03T19:45:00Z",
       "odds": {
-        "home": 4.78,
+        "home": 5,
         "draw": 4.62,
         "away": 1.7
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
+    },
+    {
+      "id": "6c6e37e9f543534624f7d133c221021f",
+      "league": "La Liga - Spain",
+      "home": "Celta Vigo",
+      "away": "Deportivo La Coruña",
+      "kickoff": "2027-01-03T20:00:00Z",
+      "odds": {
+        "home": 1.93,
+        "draw": 3.81,
+        "away": 4.83
+      },
+      "bookmakerCount": 10
+    },
+    {
+      "id": "efabfbb5bd7d70d3ca419c19f0080f97",
+      "league": "La Liga - Spain",
+      "home": "Real Betis",
+      "away": "Alavés",
+      "kickoff": "2027-01-04T20:00:00Z",
+      "odds": {
+        "home": 1.7,
+        "draw": 4.33,
+        "away": 5.3
+      },
+      "bookmakerCount": 11
     },
     {
       "id": "0e77f336282d3e01fc055f4874d5fbdb",
@@ -1105,7 +1079,7 @@
         "draw": 4.2,
         "away": 2.02
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "8b3488fd76b7cfd5728f37d0da7f5474",
@@ -1115,10 +1089,10 @@
       "kickoff": "2027-01-19T17:45:00Z",
       "odds": {
         "home": 1.7,
-        "draw": 4.81,
+        "draw": 4.7,
         "away": 4.9
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "6566e3e16419016eb7a8bc3c68ffe9c3",
@@ -1127,11 +1101,11 @@
       "away": "AS Roma",
       "kickoff": "2027-01-19T20:00:00Z",
       "odds": {
-        "home": 4.29,
+        "home": 4.25,
         "draw": 4.4,
         "away": 1.85
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "9653ebbd2f8c287a59fc9a567b679f37",
@@ -1141,10 +1115,10 @@
       "kickoff": "2027-01-19T20:00:00Z",
       "odds": {
         "home": 2.06,
-        "draw": 3.91,
+        "draw": 3.9,
         "away": 3.7
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "91872b88393bf32a4f4e12104d540f86",
@@ -1153,11 +1127,11 @@
       "away": "Club Brugge",
       "kickoff": "2027-01-19T20:00:00Z",
       "odds": {
-        "home": 2.02,
+        "home": 1.99,
         "draw": 4.35,
         "away": 3.69
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "43624afa891637169d3eda9015461f06",
@@ -1166,11 +1140,11 @@
       "away": "Liverpool",
       "kickoff": "2027-01-19T20:00:00Z",
       "odds": {
-        "home": 2.38,
+        "home": 2.43,
         "draw": 4.1,
-        "away": 3
+        "away": 2.88
       },
-      "bookmakerCount": 15
+      "bookmakerCount": 14
     },
     {
       "id": "2258713bb809dc1dc8d141f07e3bb68f",
@@ -1180,10 +1154,10 @@
       "kickoff": "2027-01-19T20:00:00Z",
       "odds": {
         "home": 1.12,
-        "draw": 13.97,
+        "draw": 12.8,
         "away": 25
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "a2ffc698acf78ca49fbe343fc97f5f10",
@@ -1196,7 +1170,7 @@
         "draw": 10.3,
         "away": 26
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "e3e54b9233c25d848f6ae905368c2420",
@@ -1206,10 +1180,10 @@
       "kickoff": "2027-01-19T20:00:00Z",
       "odds": {
         "home": 1.62,
-        "draw": 4.76,
+        "draw": 4.72,
         "away": 5.7
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "384ef578e0676ed1d45bc718cb7bc24e",
@@ -1220,9 +1194,9 @@
       "odds": {
         "home": 2.42,
         "draw": 3.85,
-        "away": 3.04
+        "away": 3.02
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "cd26145bfb0206b1158d0abfdba05013",
@@ -1232,10 +1206,10 @@
       "kickoff": "2027-01-20T17:45:00Z",
       "odds": {
         "home": 7.7,
-        "draw": 5.75,
+        "draw": 5.54,
         "away": 1.42
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "48f79cd0047207b3abaabc81f77cdfc2",
@@ -1248,7 +1222,7 @@
         "draw": 4.2,
         "away": 1.85
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "5672151d8639c066007f02ddcc05a7ab",
@@ -1261,7 +1235,7 @@
         "draw": 5.1,
         "away": 1.62
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "6ea445f99fb0846e5d565dacd37ca106",
@@ -1271,10 +1245,10 @@
       "kickoff": "2027-01-20T20:00:00Z",
       "odds": {
         "home": 3.45,
-        "draw": 4.3,
+        "draw": 4.4,
         "away": 2.08
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "2bb8b77c5e15112a74bf8a2efc0fece8",
@@ -1283,11 +1257,11 @@
       "away": "Paris Saint Germain",
       "kickoff": "2027-01-20T20:00:00Z",
       "odds": {
-        "home": 3.49,
-        "draw": 3.88,
+        "home": 3.38,
+        "draw": 3.95,
         "away": 2.18
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "759499d9ae7c63ace7a96d9048c5ad90",
@@ -1297,10 +1271,10 @@
       "kickoff": "2027-01-20T20:00:00Z",
       "odds": {
         "home": 6.93,
-        "draw": 5.48,
+        "draw": 5.39,
         "away": 1.46
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "d9e344457caf6a19a49de3e41628d2b2",
@@ -1309,11 +1283,11 @@
       "away": "PSV Eindhoven",
       "kickoff": "2027-01-20T20:00:00Z",
       "odds": {
-        "home": 2.9,
-        "draw": 4.28,
+        "home": 2.89,
+        "draw": 4.26,
         "away": 2.33
       },
-      "bookmakerCount": 15
+      "bookmakerCount": 14
     },
     {
       "id": "190606fc04be6c5fc8a31158159267c0",
@@ -1324,9 +1298,9 @@
       "odds": {
         "home": 1.56,
         "draw": 5.03,
-        "away": 5.68
+        "away": 5.65
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 15
     },
     {
       "id": "a7521aef213d47f126f4c5a600ee1746",
@@ -1348,9 +1322,9 @@
       "away": "Union Saint-Gilloise",
       "kickoff": "2027-01-21T17:45:00Z",
       "odds": {
-        "home": 1.98,
-        "draw": 3.69,
-        "away": 4.1
+        "home": 1.99,
+        "draw": 3.67,
+        "away": 4.08
       },
       "bookmakerCount": 5
     },
@@ -1387,8 +1361,8 @@
       "away": "Juventus",
       "kickoff": "2027-01-21T17:45:00Z",
       "odds": {
-        "home": 4.15,
-        "draw": 3.65,
+        "home": 4.4,
+        "draw": 3.5,
         "away": 1.98
       },
       "bookmakerCount": 5
@@ -1400,9 +1374,9 @@
       "away": "Lyon",
       "kickoff": "2027-01-21T17:45:00Z",
       "odds": {
-        "home": 4.15,
-        "draw": 3.92,
-        "away": 1.91
+        "home": 4.51,
+        "draw": 3.94,
+        "away": 1.85
       },
       "bookmakerCount": 5
     },
@@ -1452,8 +1426,8 @@
       "away": "AC Milan",
       "kickoff": "2027-01-21T20:00:00Z",
       "odds": {
-        "home": 6.51,
-        "draw": 4.36,
+        "home": 6.4,
+        "draw": 4.41,
         "away": 1.57
       },
       "bookmakerCount": 5
@@ -1491,9 +1465,9 @@
       "away": "Salzburg",
       "kickoff": "2027-01-21T20:00:00Z",
       "odds": {
-        "home": 1.27,
-        "draw": 6.34,
-        "away": 12.7
+        "home": 1.29,
+        "draw": 6.28,
+        "away": 11.9
       },
       "bookmakerCount": 5
     },
@@ -1544,8 +1518,8 @@
       "kickoff": "2027-01-21T20:00:00Z",
       "odds": {
         "home": 1.65,
-        "draw": 4.3,
-        "away": 5.48
+        "draw": 4.25,
+        "away": 5.53
       },
       "bookmakerCount": 5
     },
