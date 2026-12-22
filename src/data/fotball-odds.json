@@ -1,46 +1,7 @@
 {
-  "generatedAt": "2026-12-21T15:12:40.917Z",
+  "generatedAt": "2026-12-22T13:57:09.839Z",
   "source": "The Odds API (https://the-odds-api.com)",
   "matches": [
-    {
-      "id": "e6308e90e7c8cbe47a1463f4f78e4021",
-      "league": "Eliteserien - Norway",
-      "home": "HamKam",
-      "away": "Kongsvinger",
-      "kickoff": "2026-12-21T17:00:00Z",
-      "odds": {
-        "home": 1.55,
-        "draw": 4.9,
-        "away": 5.5
-      },
-      "bookmakerCount": 12
-    },
-    {
-      "id": "99bda48fd8bed04e7157ac15a1b50a9a",
-      "league": "EPL",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "odds": {
-        "home": 2.12,
-        "draw": 3.9,
-        "away": 3.66
-      },
-      "bookmakerCount": 25
-    },
-    {
-      "id": "757d17128db67ba3b3eb351149229ff8",
-      "league": "La Liga - Spain",
-      "home": "Athletic Bilbao",
-      "away": "Real Betis",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "odds": {
-        "home": 1.98,
-        "draw": 4,
-        "away": 3.95
-      },
-      "bookmakerCount": 21
-    },
     {
       "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
       "league": "EPL",
@@ -48,9 +9,9 @@
       "away": "Leeds United",
       "kickoff": "2026-12-26T12:30:00Z",
       "odds": {
-        "home": 2.42,
-        "draw": 3.65,
-        "away": 3.25
+        "home": 2.33,
+        "draw": 3.57,
+        "away": 3.55
       },
       "bookmakerCount": 24
     },
@@ -61,11 +22,11 @@
       "away": "Bournemouth",
       "kickoff": "2026-12-26T15:00:00Z",
       "odds": {
-        "home": 2.29,
+        "home": 2.3,
         "draw": 3.8,
-        "away": 3.4
+        "away": 3.35
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "a9308d139486c3c9767c76add61aada4",
@@ -74,11 +35,11 @@
       "away": "Brentford",
       "kickoff": "2026-12-26T15:00:00Z",
       "odds": {
-        "home": 4.8,
-        "draw": 4.34,
-        "away": 1.8
+        "home": 5,
+        "draw": 4.3,
+        "away": 1.77
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
@@ -87,11 +48,11 @@
       "away": "Brighton and Hove Albion",
       "kickoff": "2026-12-26T15:00:00Z",
       "odds": {
-        "home": 4.3,
-        "draw": 3.9,
+        "home": 4.4,
+        "draw": 3.85,
         "away": 1.97
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "7064340b123ba9c9621fc6e531258efa",
@@ -100,11 +61,11 @@
       "away": "Sunderland",
       "kickoff": "2026-12-26T15:00:00Z",
       "odds": {
-        "home": 1.91,
-        "draw": 3.67,
-        "away": 4.8
+        "home": 1.93,
+        "draw": 3.7,
+        "away": 4.9
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "680ffa7384c1137e4ff2049506e55af2",
@@ -113,11 +74,11 @@
       "away": "Liverpool",
       "kickoff": "2026-12-26T17:30:00Z",
       "odds": {
-        "home": 6.6,
-        "draw": 4.73,
+        "home": 6.4,
+        "draw": 4.8,
         "away": 1.61
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "ea74062cacb8d0c5b9267b578f2c63db",
@@ -130,7 +91,7 @@
         "draw": 4.3,
         "away": 1.92
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "35e5fdddd98872b3c4efe4a58ce46563",
@@ -139,11 +100,11 @@
       "away": "Chelsea",
       "kickoff": "2026-12-27T14:00:00Z",
       "odds": {
-        "home": 4.9,
-        "draw": 4.6,
+        "home": 5.1,
+        "draw": 4.54,
         "away": 1.72
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "5b74cd66d034e40568553b0e702b69f1",
@@ -152,11 +113,11 @@
       "away": "Nottingham Forest",
       "kickoff": "2026-12-27T16:30:00Z",
       "odds": {
-        "home": 2.23,
-        "draw": 3.9,
-        "away": 3.55
+        "home": 2.2,
+        "draw": 3.95,
+        "away": 3.5
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "66cb0f1b125af7ca4659af3183762b24",
@@ -165,11 +126,11 @@
       "away": "Arsenal",
       "kickoff": "2026-12-27T19:00:00Z",
       "odds": {
-        "home": 7.5,
+        "home": 7.6,
         "draw": 5,
         "away": 1.48
       },
-      "bookmakerCount": 24
+      "bookmakerCount": 25
     },
     {
       "id": "7b8e9fbe2e01f6d226912da50200056b",
@@ -179,8 +140,8 @@
       "kickoff": "2026-12-29T19:30:00Z",
       "odds": {
         "home": 2.73,
-        "draw": 3.75,
-        "away": 2.68
+        "draw": 3.7,
+        "away": 2.71
       },
       "bookmakerCount": 19
     },
@@ -191,7 +152,7 @@
       "away": "Leeds United",
       "kickoff": "2026-12-29T19:30:00Z",
       "odds": {
-        "home": 5.3,
+        "home": 5.4,
         "draw": 3.85,
         "away": 1.78
       },
@@ -230,7 +191,7 @@
       "away": "Bournemouth",
       "kickoff": "2026-12-30T19:30:00Z",
       "odds": {
-        "home": 3.78,
+        "home": 3.85,
         "draw": 3.96,
         "away": 2
       },
@@ -245,7 +206,7 @@
       "odds": {
         "home": 4.26,
         "draw": 4.16,
-        "away": 1.88
+        "away": 1.89
       },
       "bookmakerCount": 19
     },
@@ -257,8 +218,8 @@
       "kickoff": "2026-12-30T19:30:00Z",
       "odds": {
         "home": 1.72,
-        "draw": 4.2,
-        "away": 5.35
+        "draw": 4.11,
+        "away": 5.4
       },
       "bookmakerCount": 19
     },
@@ -282,7 +243,7 @@
       "away": "Liverpool",
       "kickoff": "2026-12-30T20:15:00Z",
       "odds": {
-        "home": 2.75,
+        "home": 2.78,
         "draw": 4.1,
         "away": 2.47
       },
@@ -299,7 +260,7 @@
         "draw": 4.4,
         "away": 1.76
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 19
     },
     {
       "id": "af77ba575e7ab544baf7f063b89d1d3c",
@@ -322,7 +283,7 @@
       "kickoff": "2027-01-02T13:00:00Z",
       "odds": {
         "home": 4.7,
-        "draw": 4.1,
+        "draw": 4.09,
         "away": 1.82
       },
       "bookmakerCount": 16
@@ -334,9 +295,9 @@
       "away": "Lazio",
       "kickoff": "2027-01-02T14:00:00Z",
       "odds": {
-        "home": 3.25,
-        "draw": 3.83,
-        "away": 2.28
+        "home": 3.3,
+        "draw": 3.87,
+        "away": 2.26
       },
       "bookmakerCount": 19
     },
@@ -374,8 +335,8 @@
       "kickoff": "2027-01-02T15:15:00Z",
       "odds": {
         "home": 2.68,
-        "draw": 3.53,
-        "away": 2.82
+        "draw": 3.45,
+        "away": 2.91
       },
       "bookmakerCount": 17
     },
@@ -387,7 +348,7 @@
       "kickoff": "2027-01-02T16:00:00Z",
       "odds": {
         "home": 2.83,
-        "draw": 3.75,
+        "draw": 3.7,
         "away": 2.65
       },
       "bookmakerCount": 18
@@ -399,7 +360,7 @@
       "away": "Frosinone",
       "kickoff": "2027-01-02T17:00:00Z",
       "odds": {
-        "home": 1.42,
+        "home": 1.43,
         "draw": 6.2,
         "away": 7.33
       },
@@ -438,9 +399,9 @@
       "away": "Barcelona",
       "kickoff": "2027-01-02T20:00:00Z",
       "odds": {
-        "home": 13,
+        "home": 12.5,
         "draw": 7.6,
-        "away": 1.3
+        "away": 1.29
       },
       "bookmakerCount": 17
     },
@@ -529,11 +490,11 @@
       "away": "Atalanta BC",
       "kickoff": "2027-01-03T14:00:00Z",
       "odds": {
-        "home": 3.5,
+        "home": 3.42,
         "draw": 3.83,
         "away": 2.23
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 19
     },
     {
       "id": "e38c9cf0c412a729c225fa2b844f4ee4",
@@ -546,7 +507,7 @@
         "draw": 6.5,
         "away": 11
       },
-      "bookmakerCount": 18
+      "bookmakerCount": 19
     },
     {
       "id": "16d4202a7f755779fa815ff5d73699b1",
@@ -582,7 +543,7 @@
       "kickoff": "2027-01-03T16:15:00Z",
       "odds": {
         "home": 1.41,
-        "draw": 5.7,
+        "draw": 5.5,
         "away": 9.5
       },
       "bookmakerCount": 18
@@ -608,7 +569,7 @@
       "kickoff": "2027-01-03T17:00:00Z",
       "odds": {
         "home": 8.5,
-        "draw": 5.1,
+        "draw": 5.04,
         "away": 1.44
       },
       "bookmakerCount": 19
@@ -620,9 +581,9 @@
       "away": "Athletic Bilbao",
       "kickoff": "2027-01-03T17:30:00Z",
       "odds": {
-        "home": 4.4,
-        "draw": 4.3,
-        "away": 1.84
+        "home": 4.1,
+        "draw": 4.5,
+        "away": 1.87
       },
       "bookmakerCount": 17
     },
@@ -633,7 +594,7 @@
       "away": "Elche CF",
       "kickoff": "2027-01-03T17:30:00Z",
       "odds": {
-        "home": 2.62,
+        "home": 2.61,
         "draw": 3.67,
         "away": 2.77
       },
@@ -650,7 +611,7 @@
         "draw": 3.48,
         "away": 2.18
       },
-      "bookmakerCount": 17
+      "bookmakerCount": 18
     },
     {
       "id": "38cfbed2cdabbe641819359c89c516a3",
@@ -672,7 +633,7 @@
       "away": "Deportivo La Coruña",
       "kickoff": "2027-01-03T20:00:00Z",
       "odds": {
-        "home": 1.94,
+        "home": 1.97,
         "draw": 3.74,
         "away": 4.5
       },
@@ -689,7 +650,7 @@
         "draw": 4.36,
         "away": 5.3
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 17
     },
     {
       "id": "50a4b42d2076075a7c8685b5faa5409d",
@@ -698,11 +659,11 @@
       "away": "AS Roma",
       "kickoff": "2027-01-05T17:30:00Z",
       "odds": {
-        "home": 5.61,
+        "home": 5.8,
         "draw": 4.58,
         "away": 1.62
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "b124ae60cde9ff40726f7eba2d907def",
@@ -711,11 +672,11 @@
       "away": "Monza",
       "kickoff": "2027-01-05T17:30:00Z",
       "odds": {
-        "home": 2.33,
+        "home": 2.34,
         "draw": 3.54,
-        "away": 3.29
+        "away": 3.4
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "2b207bc77eba283e25b2bb032cefe72c",
@@ -724,11 +685,11 @@
       "away": "Fiorentina",
       "kickoff": "2027-01-05T19:45:00Z",
       "odds": {
-        "home": 1.79,
-        "draw": 4.1,
-        "away": 4.68
+        "home": 1.89,
+        "draw": 4.06,
+        "away": 4.46
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "4884d49402c0dbdbce082a080b94d2eb",
@@ -737,11 +698,11 @@
       "away": "Torino",
       "kickoff": "2027-01-06T11:30:00Z",
       "odds": {
-        "home": 1.54,
+        "home": 1.55,
         "draw": 4.53,
         "away": 6.8
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 16
     },
     {
       "id": "08cff1d61a4e243b19aa2953d8cae7d2",
@@ -752,9 +713,9 @@
       "odds": {
         "home": 2.5,
         "draw": 3.96,
-        "away": 2.76
+        "away": 2.85
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "739cf9c3fce5b48862ad154d767353af",
@@ -763,11 +724,11 @@
       "away": "Parma",
       "kickoff": "2027-01-06T14:00:00Z",
       "odds": {
-        "home": 2.05,
+        "home": 2.08,
         "draw": 3.56,
         "away": 4.05
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "c00bd8b761b9d8a27296d16bf9e20571",
@@ -780,7 +741,7 @@
         "draw": 3.96,
         "away": 2.17
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "7310b32b178552e3140f1a223f4cc683",
@@ -789,11 +750,11 @@
       "away": "Inter Milan",
       "kickoff": "2027-01-06T19:45:00Z",
       "odds": {
-        "home": 3.35,
+        "home": 3.45,
         "draw": 4,
         "away": 2.14
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "b742c95cedca6239c2bef06a7f07c182",
@@ -806,7 +767,7 @@
         "draw": 3.58,
         "away": 3.25
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "1c1e591f0ac6bf2c661abd7b9fc1de5f",
@@ -815,11 +776,11 @@
       "away": "Cagliari",
       "kickoff": "2027-01-07T19:45:00Z",
       "odds": {
-        "home": 1.44,
+        "home": 1.47,
         "draw": 5.2,
         "away": 8.35
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "4c4858db14ce3266a9b1737a2e324590",
@@ -830,9 +791,9 @@
       "odds": {
         "home": 1.73,
         "draw": 4.6,
-        "away": 4.72
+        "away": 5.2
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 16
     },
     {
       "id": "291ea6f31719303791854ea42c92d209",
@@ -841,11 +802,11 @@
       "away": "Getafe",
       "kickoff": "2027-01-08T20:00:00Z",
       "odds": {
-        "home": 2.57,
-        "draw": 3.25,
+        "home": 2.46,
+        "draw": 3.33,
         "away": 3.3
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 14
     },
     {
       "id": "98c3bd8bef4469088ab47961134d01eb",
@@ -854,11 +815,11 @@
       "away": "Real Racing Club de Santander",
       "kickoff": "2027-01-09T13:00:00Z",
       "odds": {
-        "home": 1.23,
-        "draw": 8.35,
+        "home": 1.24,
+        "draw": 8,
         "away": 14
       },
-      "bookmakerCount": 10
+      "bookmakerCount": 13
     },
     {
       "id": "e89e1193e6959ff67bee0e3abb54038e",
@@ -867,11 +828,11 @@
       "away": "SC Freiburg",
       "kickoff": "2027-01-09T14:30:00Z",
       "odds": {
-        "home": 3.12,
-        "draw": 3.67,
+        "home": 3.25,
+        "draw": 3.7,
         "away": 2.36
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 17
     },
     {
       "id": "4e3ad276c5c0230afccf771317dddbd3",
@@ -880,11 +841,11 @@
       "away": "Augsburg",
       "kickoff": "2027-01-09T14:30:00Z",
       "odds": {
-        "home": 1.85,
+        "home": 1.87,
         "draw": 4.79,
         "away": 3.81
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 16
     },
     {
       "id": "3bdf7c83e4ff46b90b26ac63815eebb5",
@@ -895,9 +856,9 @@
       "odds": {
         "home": 1.67,
         "draw": 4.7,
-        "away": 5.25
+        "away": 5.05
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 17
     },
     {
       "id": "b197bca8515e1fc39a986bc94d63e357",
@@ -907,10 +868,10 @@
       "kickoff": "2027-01-09T14:30:00Z",
       "odds": {
         "home": 1.75,
-        "draw": 4.8,
-        "away": 4.41
+        "draw": 4.9,
+        "away": 4.7
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 17
     },
     {
       "id": "3c4ae8f75fd102f7569b507f11643137",
@@ -919,11 +880,11 @@
       "away": "RB Leipzig",
       "kickoff": "2027-01-09T14:30:00Z",
       "odds": {
-        "home": 5.15,
+        "home": 5.2,
         "draw": 5.3,
         "away": 1.62
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 17
     },
     {
       "id": "601eb778e220171b22b489c390a13c09",
@@ -932,11 +893,11 @@
       "away": "Rayo Vallecano",
       "kickoff": "2027-01-09T15:15:00Z",
       "odds": {
-        "home": 2.48,
-        "draw": 3.62,
-        "away": 3
+        "home": 2.49,
+        "draw": 3.56,
+        "away": 3.1
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "db0c21acf1542e4430fc7186b31f40c7",
@@ -946,10 +907,10 @@
       "kickoff": "2027-01-09T17:30:00Z",
       "odds": {
         "home": 1.68,
-        "draw": 4.12,
-        "away": 6
+        "draw": 4.16,
+        "away": 5.8
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "045554c6f8416a70293a35ae85056913",
@@ -958,11 +919,11 @@
       "away": "Bayern Munich",
       "kickoff": "2027-01-09T17:30:00Z",
       "odds": {
-        "home": 8.25,
+        "home": 8.5,
         "draw": 6.5,
         "away": 1.36
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 16
     },
     {
       "id": "a7c6fe3787f7818dd6c62f6d24af3459",
@@ -972,10 +933,10 @@
       "kickoff": "2027-01-09T20:00:00Z",
       "odds": {
         "home": 1.09,
-        "draw": 20,
-        "away": 36
+        "draw": 17,
+        "away": 32
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 14
     },
     {
       "id": "989d110066ffdff60bb7f6fce7c3df6c",
@@ -984,11 +945,11 @@
       "away": "Real Sociedad",
       "kickoff": "2027-01-10T13:00:00Z",
       "odds": {
-        "home": 2.53,
-        "draw": 3.72,
-        "away": 2.87
+        "home": 2.48,
+        "draw": 3.69,
+        "away": 2.96
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "03534eab545cf97fa00c932a7cdad807",
@@ -999,9 +960,9 @@
       "odds": {
         "home": 1.64,
         "draw": 4.8,
-        "away": 5.3
+        "away": 5.6
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 17
     },
     {
       "id": "1dc6e19e3fd0e539c492534f2d2db5c8",
@@ -1010,11 +971,11 @@
       "away": "Real Betis",
       "kickoff": "2027-01-10T15:15:00Z",
       "odds": {
-        "home": 3.45,
-        "draw": 3.75,
+        "home": 3.25,
+        "draw": 3.7,
         "away": 2.37
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "10c6717593c6e1c3e7023272efe3730f",
@@ -1025,9 +986,9 @@
       "odds": {
         "home": 6.25,
         "draw": 5.5,
-        "away": 1.52
+        "away": 1.53
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 17
     },
     {
       "id": "cb14a508b51ad0cb8f7682f416f6ad24",
@@ -1037,10 +998,10 @@
       "kickoff": "2027-01-10T17:30:00Z",
       "odds": {
         "home": 2.08,
-        "draw": 4.12,
+        "draw": 4.04,
         "away": 3.71
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "3edf65a55f7a358dd855abb76432f166",
@@ -1049,11 +1010,11 @@
       "away": "Barcelona",
       "kickoff": "2027-01-10T20:00:00Z",
       "odds": {
-        "home": 10,
-        "draw": 6.87,
-        "away": 1.31
+        "home": 10.3,
+        "draw": 7,
+        "away": 1.3
       },
-      "bookmakerCount": 12
+      "bookmakerCount": 15
     },
     {
       "id": "4a078ace19918987eefe21d178202931",
@@ -1063,10 +1024,10 @@
       "kickoff": "2027-01-11T20:00:00Z",
       "odds": {
         "home": 2.02,
-        "draw": 3.81,
-        "away": 4.2
+        "draw": 3.69,
+        "away": 4.3
       },
-      "bookmakerCount": 11
+      "bookmakerCount": 15
     },
     {
       "id": "99103a2debcc616510f47f0f329497ac",
@@ -1075,9 +1036,9 @@
       "away": "VfB Stuttgart",
       "kickoff": "2027-01-12T17:30:00Z",
       "odds": {
-        "home": 1.75,
+        "home": 1.77,
         "draw": 4.81,
-        "away": 4.32
+        "away": 4.21
       },
       "bookmakerCount": 9
     },
@@ -1089,7 +1050,7 @@
       "kickoff": "2027-01-12T19:30:00Z",
       "odds": {
         "home": 3.69,
-        "draw": 4.2,
+        "draw": 4.16,
         "away": 1.98
       },
       "bookmakerCount": 10
@@ -1141,7 +1102,7 @@
       "kickoff": "2027-01-13T19:30:00Z",
       "odds": {
         "home": 1.67,
-        "draw": 5.08,
+        "draw": 5.2,
         "away": 4.62
       },
       "bookmakerCount": 9
@@ -1168,7 +1129,7 @@
       "odds": {
         "home": 2.54,
         "draw": 3.84,
-        "away": 2.77
+        "away": 2.8
       },
       "bookmakerCount": 10
     },
@@ -1233,7 +1194,7 @@
       "odds": {
         "home": 1.61,
         "draw": 4.57,
-        "away": 5.7
+        "away": 5.65
       },
       "bookmakerCount": 8
     },
@@ -1283,9 +1244,9 @@
       "away": "Brest",
       "kickoff": "2027-01-17T16:15:00Z",
       "odds": {
-        "home": 1.67,
-        "draw": 4.37,
-        "away": 5.29
+        "home": 1.73,
+        "draw": 4.26,
+        "away": 4.98
       },
       "bookmakerCount": 8
     },
@@ -1309,11 +1270,11 @@
       "away": "Atlético Madrid",
       "kickoff": "2027-01-19T17:45:00Z",
       "odds": {
-        "home": 3.67,
+        "home": 3.75,
         "draw": 4.2,
         "away": 2.02
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "8b3488fd76b7cfd5728f37d0da7f5474",
@@ -1324,9 +1285,9 @@
       "odds": {
         "home": 1.7,
         "draw": 4.7,
-        "away": 4.95
+        "away": 5
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "6566e3e16419016eb7a8bc3c68ffe9c3",
@@ -1339,7 +1300,7 @@
         "draw": 4.4,
         "away": 1.84
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "9653ebbd2f8c287a59fc9a567b679f37",
@@ -1365,7 +1326,7 @@
         "draw": 4.35,
         "away": 3.75
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "43624afa891637169d3eda9015461f06",
@@ -1387,11 +1348,11 @@
       "away": "LASK",
       "kickoff": "2027-01-19T20:00:00Z",
       "odds": {
-        "home": 1.13,
-        "draw": 12.5,
+        "home": 1.12,
+        "draw": 12.6,
         "away": 26
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "a2ffc698acf78ca49fbe343fc97f5f10",
@@ -1402,9 +1363,9 @@
       "odds": {
         "home": 1.15,
         "draw": 10.3,
-        "away": 24
+        "away": 25
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "e3e54b9233c25d848f6ae905368c2420",
@@ -1417,7 +1378,7 @@
         "draw": 4.72,
         "away": 5.9
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "384ef578e0676ed1d45bc718cb7bc24e",
@@ -1430,7 +1391,7 @@
         "draw": 3.85,
         "away": 3.02
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "cd26145bfb0206b1158d0abfdba05013",
@@ -1443,7 +1404,7 @@
         "draw": 5.6,
         "away": 1.42
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "48f79cd0047207b3abaabc81f77cdfc2",
@@ -1453,7 +1414,7 @@
       "kickoff": "2027-01-20T20:00:00Z",
       "odds": {
         "home": 4.52,
-        "draw": 4.2,
+        "draw": 4.1,
         "away": 1.83
       },
       "bookmakerCount": 18
@@ -1469,7 +1430,7 @@
         "draw": 5.1,
         "away": 1.62
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "6ea445f99fb0846e5d565dacd37ca106",
@@ -1495,7 +1456,7 @@
         "draw": 4,
         "away": 2.18
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "759499d9ae7c63ace7a96d9048c5ad90",
@@ -1521,7 +1482,7 @@
         "draw": 4.36,
         "away": 2.28
       },
-      "bookmakerCount": 15
+      "bookmakerCount": 17
     },
     {
       "id": "190606fc04be6c5fc8a31158159267c0",
@@ -1534,7 +1495,7 @@
         "draw": 5.14,
         "away": 6.1
       },
-      "bookmakerCount": 16
+      "bookmakerCount": 18
     },
     {
       "id": "a7521aef213d47f126f4c5a600ee1746",
@@ -1547,7 +1508,7 @@
         "draw": 4.61,
         "away": 1.7
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "edc927fb8b7f8241aa6e3b2005e7a575",
@@ -1560,7 +1521,7 @@
         "draw": 3.84,
         "away": 3.45
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "5cfef55a934ae2048d6c878dc894b8a9",
@@ -1573,7 +1534,7 @@
         "draw": 7.3,
         "away": 1.24
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "7deb5885f29dac231660d6828c7cc9fe",
@@ -1586,7 +1547,7 @@
         "draw": 3.83,
         "away": 1.9
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "2cf26625d1498245ec3a2421b28302e8",
@@ -1599,7 +1560,7 @@
         "draw": 3.5,
         "away": 2.1
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "726ec2be01a430c758be69e8d11bb579",
@@ -1612,7 +1573,7 @@
         "draw": 3.79,
         "away": 2.02
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "ef988481edaa11ddaaeb90e59eb49b87",
@@ -1625,7 +1586,7 @@
         "draw": 4.45,
         "away": 6.19
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "37be443a04085dbbbd566902d3eb26bf",
@@ -1638,7 +1599,7 @@
         "draw": 3.75,
         "away": 3.17
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "3d7f46a3238b880eb18f378d5de75b48",
@@ -1651,7 +1612,7 @@
         "draw": 4.41,
         "away": 5.02
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "638543b99f88283c9397ff18410f481f",
@@ -1664,7 +1625,7 @@
         "draw": 4.04,
         "away": 1.69
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "0dae293c27d52cab0b5166102e11d6f9",
@@ -1673,11 +1634,11 @@
       "away": "Dinamo Zagreb",
       "kickoff": "2027-01-21T20:00:00Z",
       "odds": {
-        "home": 1.94,
+        "home": 1.95,
         "draw": 4,
         "away": 3.97
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "2c477ffedcbb0b9ff31bb42ba5b85ec7",
@@ -1690,7 +1651,7 @@
         "draw": 3.5,
         "away": 2.6
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "a0ba67ec56903947177da85bfe205c95",
@@ -1703,7 +1664,7 @@
         "draw": 6.8,
         "away": 12
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "5e3235cfcece20268bc8bb1520cb37b5",
@@ -1716,7 +1677,7 @@
         "draw": 5.2,
         "away": 1.44
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "5fc987f15852f124cadd6fbbbdf47d06",
@@ -1729,7 +1690,7 @@
         "draw": 3.8,
         "away": 3.1
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "65dda74e82c659fb02dbfa73615a0984",
@@ -1742,7 +1703,7 @@
         "draw": 4.46,
         "away": 5.75
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     },
     {
       "id": "8996f0a1fd2be4c9e1ff8ab9f41d1122",
@@ -1751,7 +1712,7 @@
       "away": "Torreense",
       "kickoff": "2027-01-21T20:00:00Z",
       "odds": {
-        "home": 1.55,
+        "home": 1.51,
         "draw": 5.02,
         "away": 7.17
       },
@@ -1768,7 +1729,7 @@
         "draw": 5.5,
         "away": 7.9
       },
-      "bookmakerCount": 14
+      "bookmakerCount": 16
     }
   ]
 }
